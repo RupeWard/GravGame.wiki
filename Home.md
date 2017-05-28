@@ -4,3 +4,4 @@
 * rect option
 * defining static blocks
 * level->game scene
+* defining classes for block providers
