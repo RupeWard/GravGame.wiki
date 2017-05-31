@@ -1,7 +1,12 @@
-
+Ongoing
 * tidy up & despam io basics
+
+Immediate
 * transform io
+* list io
+* polygon basics
 * rect option
-* defining static blocks
+* level defn defines list of static blocks
+* level defn defines list of active blocks
 * level->game scene
-* defining classes for block providers
+* 
