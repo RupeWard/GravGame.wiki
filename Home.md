@@ -12,3 +12,4 @@ Immediate
 * level editor scene
 * level select/store 
 * test levels db table
+* db versioning
