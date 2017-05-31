@@ -10,3 +10,5 @@ Immediate
 * level defn defines list of active blocks
 * level->game scene
 * level editor scene
+* level select/store 
+* test levels db table
