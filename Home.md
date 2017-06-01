@@ -3,8 +3,6 @@ Ongoing
 
 Immediate
 * level->game scene
-* * ui top bar with level name (score)
-* * ui bottom buttons with quit/restart
 * * 3d world with statics and create
 * * end game
 * polygon basics
