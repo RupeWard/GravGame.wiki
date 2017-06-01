@@ -3,7 +3,9 @@ Ongoing
 
 Immediate
 * level->game scene
+* * level handler
 * * 3d world with statics and create mesh
+* * very basic score
 * * end game
 * level editor scene
 * level select/store 
