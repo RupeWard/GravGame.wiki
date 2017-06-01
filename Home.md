@@ -3,7 +3,6 @@ Ongoing
 
 Immediate
 * polygon basics
-* rect option
 * level->game scene
 * level defn defines list of active blocks
 * level editor scene
